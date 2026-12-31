@@ -79,11 +79,6 @@ uv run uvicorn main:app --reload
 
 服务地址：<http://127.0.0.1:8000>
 
-> ⚠️ 首次启动若报 `ModuleNotFoundError: jose` 或 `passlib`，先执行：
-> ```bash
-> uv add "python-jose[cryptography]" "passlib[bcrypt]"
-> ```
-
 ### 3. 启动前端
 
 ```bash
@@ -145,5 +140,4 @@ npm run dev
 ## 注意事项
 
 - [backend/app/config.py](backend/app/config.py) 中的数据库密码和 JWT 密钥为本地开发默认值，部署到生产环境前务必修改
-- 后端 `pyproject.toml` 目前未声明 `python-jose` 与 `passlib` 两个依赖（代码中已使用），克隆后请按上文提示执行 `uv add` 补全
 - 图书新增接口会校验分类是否存在，不存在则报错，请先创建分类

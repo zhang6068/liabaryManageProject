@@ -5,8 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "aiomysql>=0uv.3.2",
+    "aiomysql>=0.3.2",
     "fastapi>=0.168.4",
+    "passlib[bcrypt]>=1.10.0",
+    "python-jose[cryptography]>=3.5.0",
     "tortoise-orm>=1.2.0",
     "uvicorn>=0.58.0",
 ]
