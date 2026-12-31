@@ -1,0 +1,44 @@
+# ======================= Python（backend） =======================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# ======================= Node（frontend） =======================
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+.eslintcache
+
+# ======================= 编辑器 / 系统文件 =======================
+**/.vscode/*
+!**/.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?
+
+# ======================= 项目中未使用的文件 =======================
+# 早期 json-server 假数据（已改用真实 FastAPI 后端，仅 npm run mock 引用）
+frontend/db.json
+
+# 早期草稿 / 练习组件（BookManage 页面的测试版本，未被任何代码引用）
+frontend/src/components/test.vue
+frontend/src/components/test1.vue
+frontend/src/components/test.txt
+
+# Vite 模板残留的静态资源（未被任何代码引用）
+frontend/src/assets/logo.svg
+frontend/src/assets/base.css
+frontend/src/assets/main.css

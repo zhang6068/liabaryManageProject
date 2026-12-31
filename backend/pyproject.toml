@@ -1,0 +1,12 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiomysql>=0uv.3.2",
+    "fastapi>=0.168.4",
+    "tortoise-orm>=1.2.0",
+    "uvicorn>=0.58.0",
+]
